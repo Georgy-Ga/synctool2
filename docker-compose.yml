@@ -1,0 +1,8 @@
+services:
+  synctool-bot:
+    build: .
+    container_name: synctool-bot
+    env_file: .env
+    shm_size: '2gb' # увеличенный shared memory для Chrome/Puppeteer
+    restart: always # автоматически перезапускаем при сбое
+    tty: true # чтобы контейнер оставался активным и логи были видны
